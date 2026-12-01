@@ -88,7 +88,7 @@ const fleet = defineCollection({
         ]),
         transmission: z.enum(['manual', 'automatic']),
         fuel: z.enum(['petrol', 'diesel', 'hybrid', 'electric']),
-        seats: z.number().int().positive(),
+        seats: z.number().int().positive().optional(),
         images: z.array(image()).min(1),
         features: z.array(z.string()).default([]),
         available: z.boolean().default(true),
