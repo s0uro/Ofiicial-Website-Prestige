@@ -87,7 +87,7 @@ const schema = saleListingSchema(entry, `/buy-sell/${entry.slug}`, schemaImageUr
           <dt class="text-fg-muted">Body</dt><dd class="text-right text-fg">{d.bodyStyle}</dd>
           <dt class="text-fg-muted">Transmission</dt><dd class="text-right text-fg">{d.transmission}</dd>
           <dt class="text-fg-muted">Fuel</dt><dd class="text-right text-fg">{d.fuel}</dd>
-          <dt class="text-fg-muted">Seats</dt><dd class="text-right text-fg">{d.seats}</dd>
+          {d.seats && (<><dt class="text-fg-muted">Seats</dt><dd class="text-right text-fg">{d.seats}</dd></>)}
           <dt class="text-fg-muted">Mileage</dt><dd class="text-right text-fg">{d.mileageKm.toLocaleString('en-IE')} km</dd>
           <dt class="text-fg-muted">Registered</dt><dd class="text-right text-fg">{d.registrationCountry}</dd>
         </dl>
